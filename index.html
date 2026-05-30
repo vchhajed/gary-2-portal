@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#05060c" />
+  <title>Gary Malkin | Music, Resonance Intelligence &amp; Living Legacy Experiences</title>
+  <meta name="description" content="Gary Malkin creates music-infused experiences, legacy commissions, and transformational media that help leaders, families, caregivers, and communities reconnect with what matters most." />
+  <meta property="og:title" content="Gary Malkin | Where Music Becomes a Pathway to Presence" />
+  <meta property="og:description" content="Explore Gary Malkin's music-infused experiences, Living Legacy commissions, Resonance Leadership Immersion, event offerings, and future app experience." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* ── Reset ─────────────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; padding: 0; overflow-x: hidden; }
+    img { display: block; max-width: 100%; }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    a { color: inherit; text-decoration: none; }
+    ::selection { background: rgba(201,162,91,.35); color: #fff8e6; }
+
+    /* ── Design tokens ──────────────────────────────────────────────────── */
+    :root {
+      --ink-deep:    #05060c;
+      --ink-mid:     #0c0e1a;
+      --ink-soft:    #141726;
+      --cream:       #f4ecd8;
+      --cream-soft:  #e8dcc0;
+      --cream-muted: #bcb19a;
+      --gold:        #c9a25b;
+      --gold-warm:   #d8b06a;
+      --gold-glow:   #f0d28a;
+      --gold-dim:    rgba(201,162,91,.22);
+      --serif:       "Playfair Display", Georgia, serif;
+      --sans:        "Inter", system-ui, sans-serif;
+      --max-w:       1200px;
+      --section-pad: 96px 24px;
+    }
+
+    /* ── Base ───────────────────────────────────────────────────────────── */
+    body {
+      background: var(--ink-deep);
+      color: var(--cream);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* ── Layout helpers ─────────────────────────────────────────────────── */
+    .wrap  { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+    .wrap--narrow { max-width: 800px;  margin: 0 auto; padding: 0 24px; }
+    .section { padding: var(--section-pad); }
+    .section--dark  { background: var(--ink-mid); }
+    .section--deeper { background: var(--ink-soft); }
+
+    /* ── Shared section typography ──────────────────────────────────────── */
+    .eyebrow {
+      display: block;
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: rgba(201,162,91,.8);
+      margin: 0 0 20px;
+    }
+    .heading-xl {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(36px, 5vw, 60px);
+      line-height: 1.1;
+      color: var(--cream);
+      margin: 0 0 28px;
+    }
+    .heading-lg {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.15;
+      color: var(--cream);
+      margin: 0 0 24px;
+    }
+    .heading-md {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(20px, 2.5vw, 28px);
+      line-height: 1.25;
+      color: var(--cream);
+      margin: 0 0 16px;
+    }
+    .body-lg {
+      font-family: var(--serif);
+      font-size: clamp(17px, 1.8vw, 20px);
+      line-height: 1.7;
+      color: var(--cream-soft);
+      margin: 0 0 24px;
+    }
+    .body-sm {
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--cream-muted);
+    }
+    .italic { font-style: italic; }
+    .gold   { color: var(--gold-warm); }
+
+    /* ── Divider ────────────────────────────────────────────────────────── */
+    .rule {
+      border: none;
+      border-top: 1px solid var(--gold-dim);
+      margin: 0;
+    }
+    .gold-line {
+      display: block;
+      height: 1px;
+      width: 64px;
+      background: linear-gradient(to right, transparent 0%, rgba(201,162,91,.55) 50%, transparent 100%);
+      margin: 0 auto 32px;
+    }
+
+    /* ── Buttons ────────────────────────────────────────────────────────── */
+    .btn-primary {
+      display: inline-block;
+      padding: 14px 32px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: #1a1306;
+      background: linear-gradient(180deg, #d8b06a 0%, #b88a3f 100%);
+      border: none;
+      border-radius: 2px;
+      box-shadow: 0 0 0 1px rgba(244,220,165,.35) inset, 0 14px 48px -18px rgba(216,176,106,.5);
+      transition: filter 220ms ease, transform 220ms ease;
+    }
+    .btn-primary:hover { filter: brightness(1.07); transform: translateY(-1px); }
+
+    .btn-outline {
+      display: inline-block;
+      padding: 13px 30px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--gold-warm);
+      background: transparent;
+      border: 1px solid rgba(201,162,91,.45);
+      border-radius: 2px;
+      transition: border-color 220ms ease, background 220ms ease, color 220ms ease;
+    }
+    .btn-outline:hover {
+      border-color: rgba(201,162,91,.8);
+      background: rgba(201,162,91,.06);
+      color: var(--gold-glow);
+    }
+
+    /* ── Nav ────────────────────────────────────────────────────────────── */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding: 20px 0;
+      transition: background 400ms ease, backdrop-filter 400ms ease, padding 300ms ease;
+    }
+    .nav.scrolled {
+      background: rgba(5,6,12,.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(201,162,91,.1);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .nav-logo-img {
+      height: 36px;
+      width: auto;
+      filter: drop-shadow(0 0 8px rgba(216,176,106,.18));
+    }
+    .nav-logo-text {
+      font-family: var(--serif);
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--cream);
+      letter-spacing: .02em;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a {
+      font-family: var(--sans);
+      font-size: 11.5px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--cream-muted);
+      transition: color 200ms ease;
+    }
+    .nav-links a:hover { color: var(--gold-warm); }
+    .nav-links .nav-cta a {
+      color: var(--gold-warm);
+      border: 1px solid rgba(201,162,91,.4);
+      padding: 7px 16px;
+      border-radius: 2px;
+      transition: background 200ms ease, border-color 200ms ease;
+    }
+    .nav-links .nav-cta a:hover {
+      background: rgba(201,162,91,.08);
+      border-color: rgba(201,162,91,.7);
+    }
+    /* Hamburger */
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 36px;
+      height: 36px;
+      background: transparent;
+      border: 1px solid rgba(201,162,91,.25);
+      border-radius: 2px;
+      padding: 8px;
+    }
+    .nav-toggle span {
+      display: block;
+      height: 1.5px;
+      background: var(--cream-muted);
+      border-radius: 2px;
+      transition: all 280ms ease;
+    }
+    .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+    /* Mobile drawer */
+    .nav-drawer {
+      display: none;
+      flex-direction: column;
+      gap: 0;
+      padding: 16px 24px 24px;
+      border-top: 1px solid rgba(201,162,91,.1);
+      background: rgba(5,6,12,.95);
+    }
+    .nav-drawer.open { display: flex; }
+    .nav-drawer a {
+      font-family: var(--sans);
+      font-size: 13px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--cream-muted);
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(201,162,91,.07);
+      transition: color 200ms ease;
+    }
+    .nav-drawer a:hover { color: var(--gold-warm); }
+    .nav-drawer a:last-child { border-bottom: none; }
+
+    @media (max-width: 820px) {
+      .nav-links { display: none; }
+      .nav-toggle { display: flex; }
+    }
+
+    /* ── Hero ───────────────────────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: var(--ink-deep);
+      padding: 120px 24px 80px;
+    }
+    .hero-glow {
+      position: absolute;
+      top: -8%;
+      left: 50%;
+      width: 1200px;
+      height: 1200px;
+      transform: translateX(-50%);
+      pointer-events: none;
+      background: radial-gradient(
+        circle at center,
+        rgba(240,210,138,.18) 0%,
+        rgba(201,162,91,.1) 20%,
+        rgba(201,162,91,.04) 38%,
+        transparent 62%
+      );
+      filter: blur(8px);
+      animation: flicker 5s ease-in-out infinite;
+    }
+    .hero-vignette {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(ellipse at center 115%, transparent 0%, rgba(0,0,0,.5) 68%, rgba(0,0,0,.82) 100%);
+    }
+    .hero-grain {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: .055;
+      mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.96 0 0 0 0 0.92 0 0 0 0 0.84 0 0 0 0.55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    }
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: 760px;
+    }
+    .hero-logo {
+      width: 120px;
+      height: auto;
+      opacity: .95;
+      filter: drop-shadow(0 0 20px rgba(216,176,106,.2));
+      margin-bottom: 36px;
+      animation: rise 1.2s ease-out both;
+    }
+    .hero-eyebrow {
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: rgba(201,162,91,.8);
+      margin: 0 0 12px;
+      animation: rise 1.2s ease-out .1s both;
+    }
+    .hero-credibility {
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--cream-muted);
+      margin: 0 0 40px;
+      animation: rise 1.2s ease-out .15s both;
+    }
+    .hero-credibility .dot { margin: 0 10px; color: rgba(201,162,91,.45); }
+    .hero-headline {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(40px, 6vw, 72px);
+      line-height: 1.07;
+      color: var(--cream);
+      margin: 0 0 28px;
+      animation: rise 1.2s ease-out .2s both;
+    }
+    .hero-sub {
+      font-family: var(--serif);
+      font-size: clamp(17px, 2vw, 21px);
+      line-height: 1.65;
+      color: var(--cream-soft);
+      max-width: 620px;
+      margin: 0 auto 48px;
+      animation: rise 1.2s ease-out .3s both;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+      animation: rise 1.2s ease-out .4s both;
+    }
+    .hero-scroll {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(201,162,91,.45);
+      font-family: var(--sans);
+      font-size: 10px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      animation: rise 1.2s ease-out .6s both;
+    }
+    .hero-scroll-line {
+      width: 1px;
+      height: 32px;
+      background: linear-gradient(to bottom, rgba(201,162,91,.5), transparent);
+      animation: scroll-drop 2s ease-in-out infinite;
+    }
+
+    /* ── Resonance Intelligence ─────────────────────────────────────────── */
+    .resonance-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    @media (max-width: 768px) {
+      .resonance-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+    .resonance-quote {
+      font-family: var(--serif);
+      font-size: clamp(22px, 3vw, 32px);
+      line-height: 1.4;
+      color: var(--cream);
+      border-left: 2px solid var(--gold);
+      padding-left: 28px;
+      margin: 0;
+    }
+    .resonance-points {
+      list-style: none;
+      margin: 28px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .resonance-points li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--sans);
+      font-size: 14px;
+      letter-spacing: .04em;
+      color: var(--cream-muted);
+    }
+    .resonance-points li::before {
+      content: "";
+      flex-shrink: 0;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    /* ── Meet Gary ──────────────────────────────────────────────────────── */
+    .gary-grid {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 72px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .gary-grid { grid-template-columns: 1fr; gap: 48px; }
+    }
+    .gary-photo-frame {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--ink-soft);
+      box-shadow:
+        0 0 0 1px rgba(201,162,91,.18) inset,
+        0 24px 80px -24px rgba(216,176,106,.28),
+        0 8px 40px -16px rgba(0,0,0,.6);
+      aspect-ratio: 3 / 4;
+    }
+    @media (max-width: 900px) {
+      .gary-photo-frame { max-width: 320px; margin: 0 auto; }
+    }
+    .gary-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .gary-photo-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(ellipse at center, transparent 50%, rgba(0,0,0,.22) 100%);
+    }
+    .gary-credentials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .gary-badge {
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold-warm);
+      border: 1px solid rgba(201,162,91,.3);
+      border-radius: 2px;
+      padding: 6px 12px;
+    }
+
+    /* ── Three Ways ─────────────────────────────────────────────────────── */
+    .ways-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 56px;
+    }
+    @media (max-width: 900px) { .ways-grid { grid-template-columns: 1fr; } }
+    @media (min-width: 580px) and (max-width: 900px) { .ways-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .way-card {
+      background: var(--ink-soft);
+      border: 1px solid rgba(201,162,91,.12);
+      border-radius: 4px;
+      padding: 36px 28px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 300ms ease, box-shadow 300ms ease;
+    }
+    .way-card:hover {
+      border-color: rgba(201,162,91,.3);
+      box-shadow: 0 12px 40px -16px rgba(216,176,106,.18);
+    }
+    .way-label {
+      font-family: var(--sans);
+      font-size: 10px;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 0 0 16px;
+    }
+    .way-title {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 22px;
+      line-height: 1.25;
+      color: var(--cream);
+      margin: 0 0 16px;
+    }
+    .way-desc {
+      font-family: var(--serif);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--cream-soft);
+      margin: 0 0 32px;
+      flex: 1;
+    }
+    .way-card .btn-outline { align-self: flex-start; font-size: 11px; }
+
+    /* ── Body of Work ───────────────────────────────────────────────────── */
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 56px;
+    }
+    @media (max-width: 1024px) { .work-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px)  { .work-grid { grid-template-columns: 1fr; } }
+    .work-card {
+      background: var(--ink-soft);
+      border: 1px solid rgba(201,162,91,.1);
+      border-radius: 4px;
+      padding: 24px 20px;
+      transition: border-color 280ms ease;
+    }
+    .work-card:hover { border-color: rgba(201,162,91,.28); }
+    .work-title {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 17px;
+      color: var(--cream);
+      margin: 0 0 10px;
+    }
+    .work-desc {
+      font-family: var(--sans);
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--cream-muted);
+      margin: 0;
+    }
+
+    /* ── App Preview ────────────────────────────────────────────────────── */
+    .app-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+    @media (max-width: 768px) { .app-inner { grid-template-columns: 1fr; gap: 48px; } }
+    .app-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 32px;
+    }
+    @media (max-width: 480px) { .app-features { grid-template-columns: 1fr; } }
+    .app-feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-family: var(--sans);
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--cream-muted);
+    }
+    .app-feature::before {
+      content: "◆";
+      font-size: 6px;
+      color: var(--gold);
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
+    .app-mockup {
+      background: var(--ink-soft);
+      border: 1px solid rgba(201,162,91,.15);
+      border-radius: 28px;
+      aspect-ratio: 9 / 16;
+      max-width: 280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding: 32px 24px;
+    }
+    .app-mockup-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #1c1a0e 0%, #2a2412 100%);
+      border: 1px solid rgba(201,162,91,.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .app-mockup-icon svg {
+      width: 32px;
+      height: 32px;
+      fill: var(--gold-warm);
+      opacity: .9;
+    }
+    .app-mockup-text {
+      font-family: var(--serif);
+      font-size: 14px;
+      color: var(--cream-muted);
+      text-align: center;
+      line-height: 1.5;
+    }
+    .app-mockup-dots {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .app-mockup-dots span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      opacity: .4;
+    }
+    .app-mockup-dots span:first-child { opacity: .9; }
+
+    /* ── Contact form ───────────────────────────────────────────────────── */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 72px;
+      align-items: start;
+    }
+    @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; gap: 48px; } }
+
+    .form-wrap { max-width: 560px; }
+    .field-grid { display: grid; gap: 18px; }
+    .field-grid.two-col { grid-template-columns: 1fr 1fr; }
+    @media (max-width: 560px) { .field-grid.two-col { grid-template-columns: 1fr; } }
+
+    .field { display: block; }
+    .field-label {
+      display: block;
+      font-family: var(--sans);
+      font-size: 10.5px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--cream-muted);
+      margin-bottom: 8px;
+    }
+    .field-label .req { color: rgba(201,162,91,.8); margin-left: 3px; }
+    .field-input, .field-select, .field-textarea {
+      width: 100%;
+      padding: 12px 16px;
+      font-family: var(--serif);
+      font-size: 17px;
+      color: var(--cream);
+      background: rgba(244,236,216,.03);
+      border: 1px solid rgba(201,162,91,.2);
+      border-radius: 2px;
+      transition: border-color 240ms ease, background 240ms ease, box-shadow 240ms ease;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .field-input::placeholder,
+    .field-textarea::placeholder { color: rgba(188,177,154,.45); }
+    .field-input:focus,
+    .field-select:focus,
+    .field-textarea:focus {
+      outline: none;
+      border-color: rgba(216,176,106,.65);
+      background: rgba(244,236,216,.05);
+      box-shadow: 0 0 0 4px rgba(201,162,91,.07);
+    }
+    .field-select {
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><path d='M0 0l5 6 5-6z' fill='%23c9a25b'/></svg>");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 36px;
+      cursor: pointer;
+    }
+    .field-select option { background: #0c0e1a; color: #f4ecd8; }
+    .field-textarea { resize: vertical; min-height: 120px; }
+    .field-input:disabled,
+    .field-select:disabled,
+    .field-textarea:disabled { opacity: .55; }
+
+    .form-submit {
+      display: block;
+      width: 100%;
+      margin-top: 28px;
+      padding: 16px 32px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: #1a1306;
+      background: linear-gradient(180deg, #d8b06a 0%, #b88a3f 100%);
+      border: none;
+      border-radius: 2px;
+      box-shadow: 0 0 0 1px rgba(244,220,165,.35) inset, 0 14px 48px -18px rgba(216,176,106,.5);
+      transition: filter 220ms ease, transform 220ms ease;
+    }
+    .form-submit:hover:not(:disabled) { filter: brightness(1.07); transform: translateY(-1px); }
+    .form-submit:disabled { filter: grayscale(.35) brightness(.85); cursor: not-allowed; }
+
+    .form-fine {
+      font-family: var(--sans);
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--cream-muted);
+      text-align: center;
+      margin-top: 14px;
+    }
+    .form-error {
+      margin-top: 16px;
+      padding: 12px 16px;
+      border: 1px solid rgba(201,162,91,.28);
+      background: rgba(201,162,91,.04);
+      border-radius: 2px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--cream-soft);
+      display: none;
+    }
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 48px 24px;
+      animation: rise .6s ease-out both;
+    }
+    .form-success.visible { display: block; }
+    .success-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gold-glow);
+      box-shadow: 0 0 24px 6px rgba(240,210,138,.5);
+      margin: 0 auto 28px;
+      animation: breathe 5s ease-in-out infinite;
+    }
+    .success-headline {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 24px;
+      line-height: 1.5;
+      color: var(--cream);
+      margin: 0 0 12px;
+    }
+    .success-body {
+      font-family: var(--serif);
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--cream-soft);
+      margin: 0;
+    }
+
+    /* ── Footer ─────────────────────────────────────────────────────────── */
+    .footer {
+      padding: 64px 24px;
+      border-top: 1px solid rgba(201,162,91,.1);
+    }
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .footer-logo-img {
+      height: 44px;
+      width: auto;
+      opacity: .85;
+      filter: drop-shadow(0 0 12px rgba(216,176,106,.15));
+    }
+    .footer-tagline {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--cream-muted);
+      text-align: center;
+      max-width: 540px;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      justify-content: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .footer-links a {
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: rgba(188,177,154,.5);
+      transition: color 200ms ease;
+    }
+    .footer-links a:hover { color: var(--gold-warm); }
+    .footer-copy {
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: rgba(188,177,154,.4);
+      text-align: center;
+    }
+
+    /* ── Animations ─────────────────────────────────────────────────────── */
+    @keyframes flicker {
+      0%, 100% { opacity: .9; transform: translateX(-50%) scale(1); }
+      22%       { opacity: .75; transform: translateX(-50%) translateY(-1px) scale(1.01); }
+      55%       { opacity: 1; transform: translateX(-50%) scale(.996); }
+      80%       { opacity: .83; transform: translateX(-50%) translateY(.5px) scale(1.005); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: .5; }
+      50% { opacity: .9; }
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes scroll-drop {
+      0%, 100% { opacity: .35; transform: scaleY(1); }
+      50% { opacity: .7; transform: scaleY(1.1); }
+    }
+
+    /* Fade-in on scroll */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-glow, .success-dot { animation: none; }
+      .hero-logo, .hero-eyebrow, .hero-credibility, .hero-headline,
+      .hero-sub, .hero-ctas, .hero-scroll { animation: none; }
+      .fade-in { opacity: 1; transform: none; transition: none; }
+      * { scroll-behavior: auto !important; }
+    }
+
+    /* ── Misc ───────────────────────────────────────────────────────────── */
+    @media (min-width: 640px) {
+      .section { padding: 112px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       NAV
+  ════════════════════════════════════════════════════════════════════════════ -->
+  <header>
+    <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo" aria-label="Gary Malkin — home">
+          <img class="nav-logo-img"
+            src="https://portalsofawe.com/wp-content/uploads/2025/09/GM-LOGO-TRANSPARENT.png"
+            alt="Gary Malkin" />
+          <span class="nav-logo-text">Gary Malkin</span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#about-gary">About</a></li>
+          <li><a href="#resonance">Resonance</a></li>
+          <li><a href="#ways-to-work">Work With Gary</a></li>
+          <li><a href="#body-of-work">Legacy</a></li>
+          <li><a href="#app-preview">App</a></li>
+          <li class="nav-cta"><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-drawer" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="nav-drawer" id="nav-drawer" role="menu">
+        <a href="#about-gary" role="menuitem">About Gary</a>
+        <a href="#resonance" role="menuitem">Resonance Intelligence</a>
+        <a href="#ways-to-work" role="menuitem">Work With Gary</a>
+        <a href="#body-of-work" role="menuitem">Body of Work</a>
+        <a href="#app-preview" role="menuitem">App</a>
+        <a href="#contact" role="menuitem">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         HERO
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="hero" class="hero" aria-labelledby="hero-headline">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <img class="hero-logo"
+          src="https://portalsofawe.com/wp-content/uploads/2025/09/GM-LOGO-TRANSPARENT.png"
+          alt="Gary Malkin" />
+
+        <p class="hero-eyebrow">Resonance Intelligence for a More Human World</p>
+
+        <p class="hero-credibility">
+          Emmy Award-Winning Composer
+          <span class="dot" aria-hidden="true">·</span>
+          Founder, Global Wisdom Foundation
+          <span class="dot" aria-hidden="true">·</span>
+          Creator of Graceful Passages
+        </p>
+
+        <h1 class="hero-headline" id="hero-headline">
+          Where Music Becomes<br />
+          <span class="italic gold">a Pathway to Presence</span>
+        </h1>
+
+        <p class="hero-sub">
+          Gary Malkin creates music-infused experiences, legacy commissions, and transformational media
+          that help leaders, families, caregivers, and communities reconnect with what matters most.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#ways-to-work" class="btn-primary">Explore Gary's Work</a>
+          <a href="#contact" class="btn-outline">Invite Gary to Your Event</a>
+          <a href="#contact" class="btn-outline">Explore Living Legacy</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <div class="hero-scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         RESONANCE INTELLIGENCE
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="resonance" class="section section--dark" aria-labelledby="resonance-heading">
+      <div class="wrap">
+        <div class="resonance-grid fade-in">
+          <div>
+            <span class="eyebrow">The Shift</span>
+            <blockquote class="resonance-quote">
+              AI is mastering logic, speed, and precision. What remains uniquely human is your ability to resonate.
+            </blockquote>
+          </div>
+          <div>
+            <h2 class="heading-md" id="resonance-heading">What is Resonance Intelligence?</h2>
+            <p class="body-lg">
+              Resonance Intelligence is the human capacity to access emotional depth, presence, relational truth, meaning, coherence, and wisdom — in an accelerated world.
+            </p>
+            <p class="body-sm" style="margin-bottom: 24px;">
+              Gary's work helps people return to the capacities no machine can replace: presence, feeling, connection, coherence, and resonance.
+            </p>
+            <ul class="resonance-points" aria-label="Core resonance capacities">
+              <li>Emotional coherence and heart-mind harmony</li>
+              <li>Presence in moments of transition and uncertainty</li>
+              <li>Music as a pathway to remembrance and meaning</li>
+              <li>Human connection in the age of artificial intelligence</li>
+              <li>Relational truth and wisdom in leadership</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         MEET GARY
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="about-gary" class="section" aria-labelledby="gary-heading">
+      <div class="wrap">
+        <div class="gary-grid fade-in">
+          <div>
+            <div class="gary-photo-frame">
+              <img
+                src="https://portalsofawe.com/wp-content/uploads/2025/09/GM-COLOR-NOT-CROPPED-copy.jpg"
+                alt="Gary Malkin"
+                loading="lazy"
+              />
+              <div class="gary-photo-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="gary-credentials">
+              <span class="gary-badge">Emmy Award Winner</span>
+              <span class="gary-badge">Resonance Strategist</span>
+              <span class="gary-badge">Composer · Performer</span>
+            </div>
+          </div>
+          <div>
+            <span class="eyebrow">About</span>
+            <h2 class="heading-lg" id="gary-heading">Meet Gary Malkin</h2>
+            <p class="body-lg" style="margin-bottom: 20px; font-style: italic;">
+              Emmy Award-Winning Composer &amp; Resonance Strategist
+            </p>
+            <p class="body-lg">
+              Gary Malkin is an Emmy Award-winning composer, performer, and resonance strategist whose work has helped people across healthcare, leadership, spiritual, and transformational spaces reconnect with what matters most.
+            </p>
+            <p class="body-lg">
+              As the creator of <em>Graceful Passages</em>, <em>Care for the Journey</em>, <em>Transformances™</em>, and decades of music-infused wisdom media, Gary has developed a rare capacity to use music, spoken word, silence, and presence to open the human heart.
+            </p>
+            <p class="body-sm">
+              Today, Gary's work supports leaders, families, caregivers, event communities, and legacy stewards through immersive experiences, commissioned legacy works, and daily resonance practices.
+            </p>
+            <div style="margin-top: 36px;">
+              <a href="#ways-to-work" class="btn-outline">Explore Ways to Work With Gary</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         THREE WAYS TO WORK WITH GARY
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="ways-to-work" class="section section--deeper" aria-labelledby="ways-heading">
+      <div class="wrap">
+        <div class="fade-in" style="text-align: center; max-width: 680px; margin: 0 auto;">
+          <span class="eyebrow">Three Ways to Work With Gary</span>
+          <h2 class="heading-xl" id="ways-heading">Three Thresholds.<br />One Invitation.</h2>
+          <p class="body-lg">
+            Gary's work meets people, leaders, and communities at three powerful thresholds: personal transformation, shared experience, and lasting legacy.
+          </p>
+        </div>
+
+        <div class="ways-grid">
+
+          <article class="way-card fade-in">
+            <p class="way-label">Transform Yourself</p>
+            <h3 class="way-title">Resonance Leadership Immersion™</h3>
+            <p class="way-desc">
+              A premium transformational experience for leaders ready to reconnect presence, purpose, emotional coherence, and execution in an accelerated world.
+            </p>
+            <a href="#contact" class="btn-outline" aria-label="Apply for the Resonance Leadership Immersion">Explore the Immersion</a>
+          </article>
+
+          <article class="way-card fade-in">
+            <p class="way-label">Transform Your Event</p>
+            <h3 class="way-title">Resonance Performance Experience™</h3>
+            <p class="way-desc">
+              A keynote and musical immersion that opens the emotional heart of a room and creates shared coherence, presence, and connection for your audience.
+            </p>
+            <a href="#contact" class="btn-outline" aria-label="Invite Gary to your event">Invite Gary to Your Event</a>
+          </article>
+
+          <article class="way-card fade-in">
+            <p class="way-label">Transform Your Legacy</p>
+            <h3 class="way-title">Living Legacy Project™</h3>
+            <p class="way-desc">
+              A commissioned music-infused legacy artifact preserving voice, wisdom, and deeper truth for family, community, organization, or future generations.
+            </p>
+            <a href="#contact" class="btn-outline" aria-label="Explore a Living Legacy commission">Explore Living Legacy</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         BODY OF WORK
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="body-of-work" class="section" aria-labelledby="work-heading">
+      <div class="wrap">
+        <div class="fade-in" style="text-align: center; max-width: 680px; margin: 0 auto;">
+          <span class="eyebrow">A Life's Work</span>
+          <h2 class="heading-xl" id="work-heading">A Body of Work Rooted in<br />Music, Wisdom, and Human Presence</h2>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card fade-in">
+            <h3 class="work-title">Graceful Passages</h3>
+            <p class="work-desc">A beloved companion for living and dying — Gary's landmark contribution to healthcare, hospice, and end-of-life support worldwide.</p>
+          </article>
+          <article class="work-card fade-in">
+            <h3 class="work-title">Care for the Journey</h3>
+            <p class="work-desc">Music and wisdom media created specifically for caregivers and healthcare professionals navigating the depth of their calling.</p>
+          </article>
+          <article class="work-card fade-in">
+            <h3 class="work-title">Transformances™</h3>
+            <p class="work-desc">Music-infused spoken-wisdom experiences that transform insight into presence and open audiences to their own deeper truth.</p>
+          </article>
+          <article class="work-card fade-in">
+            <h3 class="work-title">Alchemical Wisdom</h3>
+            <p class="work-desc">Gary's signature method of transmuting spoken truth through the alchemy of music — a process of meaning-making through sound.</p>
+          </article>
+          <article class="work-card fade-in">
+            <h3 class="work-title">WisdomTracks</h3>
+            <p class="work-desc">Audio media pairing Gary's original music with the voices of wisdom teachers, poets, and contemplative thinkers.</p>
+          </article>
+          <article class="work-card fade-in">
+            <h3 class="work-title">Islands of Inner Peace</h3>
+            <p class="work-desc">Biophilic and contemplative audio-visual media experiences designed to restore calm, awe, and a sense of inner spaciousness.</p>
+          </article>
+          <article class="work-card fade-in">
+            <h3 class="work-title">Healthcare &amp; Hospice</h3>
+            <p class="work-desc">Over three decades of music and presence-based work deployed in institutional care settings, hospitals, and end-of-life programs.</p>
+          </article>
+          <article class="work-card fade-in">
+            <h3 class="work-title">Music &amp; Media Collaborations</h3>
+            <p class="work-desc">A broad body of collaborative work with wisdom teachers, cultural voices, documentary filmmakers, and transformational leaders.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         APP PREVIEW
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="app-preview" class="section section--dark" aria-labelledby="app-heading">
+      <div class="wrap">
+        <div class="app-inner fade-in">
+          <div>
+            <span class="eyebrow">Coming Soon</span>
+            <h2 class="heading-xl" id="app-heading">Gary Malkin<br /><span class="italic gold">in Your Pocket</span></h2>
+            <p class="body-lg">
+              A mobile-first experience bringing Gary's music, wisdom tracks, meditations, Transformances™, and resonance practices into your daily life.
+            </p>
+            <div class="app-features" aria-label="App features">
+              <div class="app-feature">Daily Resonance Practices</div>
+              <div class="app-feature">Quick Support Practices</div>
+              <div class="app-feature">WisdomTracks</div>
+              <div class="app-feature">Graceful Passages Resources</div>
+              <div class="app-feature">Soul Journal</div>
+              <div class="app-feature">Resonance Pathways</div>
+              <div class="app-feature">Music for Presence</div>
+              <div class="app-feature">Care for the Journey</div>
+            </div>
+            <div style="margin-top: 40px;">
+              <a href="#contact" class="btn-primary">Join the App Waitlist</a>
+            </div>
+          </div>
+
+          <div style="display: flex; justify-content: center;">
+            <div class="app-mockup" aria-hidden="true">
+              <div class="app-mockup-icon">
+                <!-- Musical note icon -->
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+              </div>
+              <div class="app-mockup-text">
+                Daily Resonance<br />for a More Human Life
+              </div>
+              <div class="app-mockup-dots">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         CONTACT / INQUIRY FORM
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="contact" class="section section--deeper" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <div class="contact-grid">
+
+          <div class="fade-in">
+            <span class="eyebrow">Work With Gary</span>
+            <h2 class="heading-xl" id="contact-heading">Begin the Conversation</h2>
+            <p class="body-lg">
+              Whether you are exploring a private legacy commission, an event experience, a leadership immersion, or the future app, this form routes your inquiry to the right next step.
+            </p>
+            <hr class="rule" style="margin: 32px 0;" />
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+              <div>
+                <p class="eyebrow" style="margin-bottom: 6px;">Living Legacy</p>
+                <p class="body-sm">A commissioned music-infused legacy artifact. Typically $15K–$50K+.</p>
+              </div>
+              <div>
+                <p class="eyebrow" style="margin-bottom: 6px;">Leadership Immersion</p>
+                <p class="body-sm">A premium cohort experience. $3,997 per participant.</p>
+              </div>
+              <div>
+                <p class="eyebrow" style="margin-bottom: 6px;">Event Experience</p>
+                <p class="body-sm">A keynote + musical immersion for your gathering or conference.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="fade-in">
+            <div class="form-wrap" id="form-wrap">
+              <form id="inquiry-form" novalidate>
+                <div class="field-grid two-col">
+                  <label class="field">
+                    <span class="field-label">First name <span class="req" aria-hidden="true">·</span></span>
+                    <input class="field-input" name="firstName" type="text" autocomplete="given-name" required placeholder="First" />
+                  </label>
+                  <label class="field">
+                    <span class="field-label">Last name <span class="req" aria-hidden="true">·</span></span>
+                    <input class="field-input" name="lastName" type="text" autocomplete="family-name" required placeholder="Last" />
+                  </label>
+                </div>
+                <div class="field-grid" style="margin-top: 18px;">
+                  <label class="field">
+                    <span class="field-label">Email <span class="req" aria-hidden="true">·</span></span>
+                    <input class="field-input" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@example.com" />
+                  </label>
+                  <label class="field">
+                    <span class="field-label">Phone <span class="body-sm" style="letter-spacing:0; text-transform:none;">(optional)</span></span>
+                    <input class="field-input" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+1 (555) 000-0000" />
+                  </label>
+                  <label class="field">
+                    <span class="field-label">Organization / Website <span class="body-sm" style="letter-spacing:0; text-transform:none;">(optional)</span></span>
+                    <input class="field-input" name="organization" type="text" autocomplete="organization" placeholder="Your company or website" />
+                  </label>
+                  <label class="field">
+                    <span class="field-label">What best describes your inquiry? <span class="req" aria-hidden="true">·</span></span>
+                    <select class="field-select" name="inquiryType" required>
+                      <option value="" disabled selected>Select one…</option>
+                      <option value="Invite Gary to speak / facilitate">Invite Gary to speak / facilitate</option>
+                      <option value="Explore a Living Legacy">Explore a Living Legacy</option>
+                      <option value="Apply for Resonance Leadership Immersion">Apply for Resonance Leadership Immersion</option>
+                      <option value="Healthcare / institutional partnership">Healthcare / institutional partnership</option>
+                      <option value="Media / licensing">Media / licensing</option>
+                      <option value="Gary Malkin App / app inquiry">Gary Malkin App / waitlist</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span class="field-label">Tell us a little about what you're exploring</span>
+                    <textarea class="field-textarea" name="message" placeholder="Share as much or as little as feels right…"></textarea>
+                  </label>
+                </div>
+
+                <div id="form-error" class="form-error" role="alert"></div>
+
+                <button type="submit" id="form-submit" class="form-submit">Submit Inquiry</button>
+                <p class="form-fine">Your inquiry will be reviewed with care. No spam, ever.</p>
+              </form>
+            </div>
+
+            <div class="form-success" id="form-success" role="status" aria-live="polite">
+              <div class="success-dot" aria-hidden="true"></div>
+              <p class="success-headline">Thank you for reaching out.</p>
+              <p class="success-body">Your inquiry has been received. Someone from the team will review your message and follow up if there appears to be alignment.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <img class="footer-logo-img"
+        src="https://portalsofawe.com/wp-content/uploads/2025/09/GM-LOGO-TRANSPARENT.png"
+        alt="Gary Malkin" />
+      <p class="footer-tagline">
+        Music-infused experiences, legacy commissions, and transformational media for a more present and connected world.
+      </p>
+      <ul class="footer-links" role="list">
+        <li><a href="#resonance">Resonance Intelligence</a></li>
+        <li><a href="#ways-to-work">Work With Gary</a></li>
+        <li><a href="#body-of-work">Body of Work</a></li>
+        <li><a href="#app-preview">App</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© <span id="footer-year"></span> Gary Malkin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      // ── Year ──────────────────────────────────────────────────────────────
+      document.getElementById("footer-year").textContent = new Date().getFullYear();
+
+      // ── Nav: solid on scroll ──────────────────────────────────────────────
+      var nav = document.getElementById("nav");
+      function onScroll() {
+        if (window.scrollY > 60) {
+          nav.classList.add("scrolled");
+        } else {
+          nav.classList.remove("scrolled");
+        }
+      }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
+      // ── Mobile menu ───────────────────────────────────────────────────────
+      var toggle = document.getElementById("nav-toggle");
+      var drawer = document.getElementById("nav-drawer");
+      toggle.addEventListener("click", function () {
+        var open = drawer.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      // Close drawer when a link is clicked
+      drawer.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          drawer.classList.remove("open");
+          toggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // ── Fade-in on scroll ─────────────────────────────────────────────────
+      var fadeEls = document.querySelectorAll(".fade-in");
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              e.target.classList.add("visible");
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        fadeEls.forEach(function (el) { io.observe(el); });
+      } else {
+        fadeEls.forEach(function (el) { el.classList.add("visible"); });
+      }
+
+      // ── Contact form ──────────────────────────────────────────────────────
+      var PROXY = "/.netlify/functions/submit-inquiry";
+
+      var form       = document.getElementById("inquiry-form");
+      var formWrap   = document.getElementById("form-wrap");
+      var formSuccess = document.getElementById("form-success");
+      var submitBtn  = document.getElementById("form-submit");
+      var errorBox   = document.getElementById("form-error");
+      var allInputs  = form.querySelectorAll(".field-input, .field-select, .field-textarea");
+
+      function setLoading(on) {
+        submitBtn.disabled = on;
+        submitBtn.setAttribute("aria-busy", on ? "true" : "false");
+        submitBtn.textContent = on ? "Submitting…" : "Submit Inquiry";
+        allInputs.forEach(function (i) { i.disabled = on; });
+      }
+
+      function showError(msg) {
+        errorBox.textContent = msg;
+        errorBox.style.display = "block";
+      }
+      function clearError() {
+        errorBox.textContent = "";
+        errorBox.style.display = "none";
+      }
+
+      function showSuccess() {
+        formWrap.style.display = "none";
+        formSuccess.classList.add("visible");
+      }
+
+      function isEmail(s) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s); }
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        if (submitBtn.disabled) return;
+        clearError();
+
+        var fd = new FormData(form);
+        var data = {
+          first_name:    (fd.get("firstName")    || "").trim(),
+          last_name:     (fd.get("lastName")     || "").trim(),
+          email:         (fd.get("email")        || "").trim(),
+          phone:         (fd.get("phone")        || "").trim(),
+          organization:  (fd.get("organization") || "").trim(),
+          inquiry_type:  (fd.get("inquiryType")  || "").trim(),
+          message:       (fd.get("message")      || "").trim(),
+        };
+
+        if (!data.first_name || !data.last_name) {
+          showError("Please enter your full name.");
+          return;
+        }
+        if (!data.email || !isEmail(data.email)) {
+          showError("Please enter a valid email address.");
+          return;
+        }
+        if (!data.inquiry_type) {
+          showError("Please select what best describes your inquiry.");
+          return;
+        }
+
+        setLoading(true);
+        try {
+          var res = await fetch(PROXY, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(data),
+          });
+          var json = null;
+          try { json = await res.json(); } catch (_) {}
+
+          if (!res.ok || !json || json.ok !== true) {
+            throw new Error((json && json.error) || ("HTTP " + res.status));
+          }
+          showSuccess();
+        } catch (err) {
+          console.error("Inquiry submission failed:", err);
+          setLoading(false);
+          showError("Something went wrong. Please try again or email us directly.");
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
